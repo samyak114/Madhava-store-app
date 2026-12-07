@@ -1,4 +1,4 @@
-package com.example.madhva_store.ui.theme
+package com.example.madhva_store.core.theme
 
 import androidx.compose.ui.graphics.Color
 

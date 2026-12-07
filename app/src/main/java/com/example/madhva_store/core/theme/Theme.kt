@@ -1,4 +1,4 @@
-package com.example.madhva_store.ui.theme
+package com.example.madhva_store.core.theme
 
 import android.app.Activity
 import android.os.Build
@@ -36,8 +36,8 @@ private val LightColorScheme = lightColorScheme(
 @Composable
 fun MadhvastoreTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    // Off by default: the design uses one fixed brand primary, not the wallpaper palette
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
